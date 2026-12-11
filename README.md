@@ -12,7 +12,7 @@ A free, interactive introduction to mathematical tilings for undergraduate stude
    - `README.md` — these instructions
 3. Commit the files to your `main` branch.
 4. In the repository choose **Settings → Pages → Build and deployment → Source: Deploy from a branch**, then set **Branch: main** and **Folder: / (root)**; click **Save**.
-5. In **Actions**, check that the Pages deployment succeeds. A repository called `tiling-theory-lab` under the account `YOUR-USERNAME` will normally be available at `https://YOUR-USERNAME.github.io/tiling-theory-lab/`. If you chose a different name, replace the last part with your repository name.
+5. In **Actions**, check that the Pages deployment succeeds. A repository called `tiling-theory-lab` under the account `maggieha1` will normally be available at `https://maggieha1.github.io/tiling-theory-lab/`. If you chose a different name, replace the last part with the repository name.
 
 **Important:** The files must be named exactly `index.html`, `style.css`, and `app.js`, with the capitalization shown. Do not upload only the ZIP or nest the files inside a `tiling-theory-lab-final` folder.
 
