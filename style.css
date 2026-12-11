@@ -1,0 +1,187 @@
+:root{font-family:system-ui,sans-serif;color:#193b39;background:#f6f5ef;line-height:1.65;--accent:#006d63}*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:270px 1fr;min-height:100vh}aside{background:#123b38;color:#e8f2e9;padding:30px 22px;position:sticky;top:0;height:100vh;overflow:auto}.brand{font-weight:800;letter-spacing:.13em;color:white;text-decoration:none}.muted,small{color:#a9c7bd;font-size:13px}nav{display:grid;gap:5px;margin:24px 0}nav a{color:#d6e7df;text-decoration:none;padding:10px;border-radius:7px;font-size:14px}nav a.active,nav a:hover{background:#2c5953;color:white}progress{width:100%;accent-color:#d9bd73}main{max-width:1050px;width:100%;padding:30px 48px 60px;margin:auto}header,footer{display:flex;justify-content:space-between;gap:12px;align-items:center}header,.eyebrow{font-size:11px;letter-spacing:.14em;font-weight:800;color:#54756c}h1{font-family:Georgia,serif;font-size:clamp(36px,5vw,64px);line-height:1.05;letter-spacing:-.04em;margin:22px 0}h2{font-size:23px;line-height:1.3}p{max-width:76ch}.lead{font-size:19px;color:#48625d}.panel,.concept{background:white;border:1px solid #d8e2d9;border-radius:14px;padding:24px;margin:22px 0}.concept{border-left:4px solid #d4a44c}button,select,input{font:inherit}button,select{border:1px solid #b9ccc3;border-radius:7px;padding:8px 13px;background:white;color:#16463e;cursor:pointer}button:hover{background:#e4f0e9}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d69b36;outline-offset:3px}#complete{background:var(--accent);color:white}#controls{display:flex;flex-wrap:wrap;gap:15px;align-items:center;margin-bottom:15px}label{display:flex;gap:9px;align-items:center;flex-wrap:wrap}input[type=range]{accent-color:var(--accent);max-width:150px}svg{display:block;width:100%;background:#edf2eb;border-radius:8px;max-height:400px}#readout{font-variant-numeric:tabular-nums;font-size:14px}#quiz .answers{display:grid;gap:8px}#quiz button{text-align:left}#feedback{min-height:28px;font-weight:600}a{color:var(--accent)}@media(max-width:760px){body{display:block}aside{position:static;height:auto;padding:18px}nav{grid-template-columns:repeat(2,1fr);margin:12px 0}main{padding:20px}header{flex-wrap:wrap}.panel{padding:16px}}
+
+/* Module 2: guided, accessible polygon laboratory. */
+.lab-intro{background:#f0f7f1;border-left:4px solid #5ba99a;border-radius:8px;padding:12px 17px;margin:10px 0 18px}
+.lab-intro p{margin:5px 0 0;font-size:14px;line-height:1.55}
+.lab-tabs{display:flex;flex-wrap:wrap;gap:7px;width:100%;border-bottom:1px solid #d8e2d9;padding-bottom:10px}
+.lab-tab{font-weight:700;background:#f5f8f5}
+.lab-tab.selected{background:#16463e;color:white;border-color:#16463e}
+.lab-side-control{font-weight:650;gap:13px}
+.lab-side-control input[type=range]{width:180px;max-width:35vw}
+.lab-side-control output{min-width:25px;font-variant-numeric:tabular-nums;font-size:18px;font-weight:800}
+.lab-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+.lab-actions button{min-height:42px}
+.lab-actions button.lab-primary{background:#006d63;color:white;border-color:#006d63;font-weight:700}
+.lab-actions button.lab-primary:hover:not(:disabled){background:#04524d}
+.lab-actions button:disabled{opacity:.46;cursor:not-allowed}
+.lab-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.lab-metric{display:flex;flex-direction:column;background:#f0f5f1;border-radius:9px;padding:12px 14px;min-width:0}
+.lab-metric-label{font-size:12px;color:#48625d}
+.lab-metric strong{font-size:clamp(17px,2.2vw,25px);line-height:1.25;font-variant-numeric:tabular-nums;color:#123b38}
+#readout{border-top:1px solid #e1e9e2;padding-top:13px;line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:550px){.lab-stats{grid-template-columns:1fr 1fr}.lab-metric:last-child{grid-column:1/-1}.lab-actions button{flex:1 1 auto}.lab-tab{flex:1 1 100%}}
+
+/* Module 3: read polygon sequences before interpreting their angle totals. */
+.vertex-pattern-picker{display:flex;flex:1 1 100%;align-items:flex-start;flex-direction:column;gap:7px;font-weight:700;color:#214e46}
+.vertex-pattern-picker select{max-width:100%;width:min(100%,580px);font-weight:500}
+.vertex-sequence{width:100%;display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.vertex-chip{border:1px dashed #b9c8be;border-radius:8px;padding:7px 10px;background:#f4f6f1;color:#526a60;font-size:12.5px;line-height:1.4}
+.vertex-chip.placed{background:color-mix(in srgb,var(--tile-color) 24%, white);border:1px solid var(--tile-color);color:#193b39;font-weight:700}
+.vertex-chip.next{border:2px solid #24675e;color:#143d38;background:#eef8f0}
+@media(max-width:550px){.vertex-sequence{gap:5px}.vertex-chip{font-size:11.5px;padding:6px 8px}}
+
+/* Module 4: explicit mirror diagram and clear transformation controls. */
+.transformation-select{width:100%}
+.transformation-select label{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-weight:700}
+.transformation-select select{max-width:100%;width:min(100%,510px);font-weight:500}
+.transformation-adjust{width:100%;padding:4px 0}
+.transformation-adjust label input[type=range]{width:220px;max-width:56vw}
+@media(max-width:550px){.transformation-adjust label{align-items:flex-start}.transformation-select select{width:100%}}
+
+
+/* Module 5: make periodic slides and lattice bases legible on any screen. */
+.period-choices,.period-sliders{display:flex;flex-direction:column;gap:13px;width:100%}
+.period-picker{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-weight:700}
+.period-picker select{width:min(100%,530px);font-weight:500}
+.period-choices .lab-side-control,.period-sliders .lab-side-control{font-weight:650}
+.period-choices .lab-side-control input[type=range],.period-sliders .lab-side-control input[type=range]{width:220px;max-width:55vw}
+@media(max-width:550px){.period-choices,.period-sliders{gap:10px}.period-picker select{width:100%}}
+
+/* Module 6: show what is being substituted, then how a period is tested. */
+.fib-concepts{margin:24px 0}
+.fib-concepts h2{margin-bottom:12px}
+.fib-definitions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fib-definitions>div{border:1px solid #ccded3;border-radius:10px;padding:14px;background:#f4f9f5}
+.fib-definitions>div strong{color:#195c51}
+.fib-definitions p{font-size:14px;line-height:1.55;margin:8px 0 0}
+.fib-caution{padding:10px 13px;background:#fcf2de;border-left:4px solid #ca9e46;border-radius:5px;font-size:14px}
+.fib-rules{width:100%;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:#f3f8f3;border-radius:9px;padding:12px}
+.fib-rule{display:flex;gap:7px;align-items:center;border:1px solid #c9ddd0;background:white;border-radius:9px;padding:7px 10px}
+.fib-rule>strong{font-size:12px;margin-right:4px}
+.fib-rule span.fib-L,.fib-rule span.fib-S{padding:2px 9px;border-radius:5px;font-weight:800;color:#143b36}
+.fib-L{background:#89c7ba}.fib-S{background:#efd18b}
+.fib-rules>p{font-size:13px;margin:0;flex:1 1 210px;line-height:1.4}
+.fib-compare-settings{width:100%;display:grid;grid-template-columns:1fr;gap:12px}
+.fib-picker{font-weight:700;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.fib-picker select{width:min(100%,530px);font-weight:500}
+.fib-compare-settings .lab-side-control input[type=range]{max-width:55vw;width:240px}
+@media(max-width:760px){.fib-definitions{grid-template-columns:1fr}}
+@media(max-width:550px){.fib-rules{gap:8px}.fib-rule{padding:5px 8px}.fib-compare-settings .lab-side-control{align-items:flex-start}.fib-picker select{width:100%}}
+
+
+/* Module 6 · authentic Penrose P3 rhombus subdivision lab */
+.penrose-explainer{margin:24px 0;padding:19px 22px;background:#f4f9f5;border:1px solid #cdded3;border-radius:12px}
+.penrose-explainer h2{margin-top:0}
+.penrose-tile-key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+.penrose-tile-key>div{display:flex;flex-direction:column;align-items:center;gap:2px;background:white;border:1px solid #d7e5da;border-radius:10px;padding:10px}
+.penrose-tile-key svg{height:100px;max-height:none;width:min(100%,170px);background:transparent}
+.penrose-tile-key strong{line-height:1.25}
+.penrose-tile-key span{font-size:13px;color:#56736a}
+.penrose-settings{display:flex;flex-direction:column;gap:12px;width:100%}
+.penrose-settings .lab-side-control input[type=range]{width:200px;max-width:52vw}
+.penrose-settings .fib-picker select{width:min(100%,480px)}
+.penrose-halves{font-weight:600;align-self:flex-start}
+.penrose-halves input{width:17px;height:17px;accent-color:#006d63}
+.penrose-color-dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:3px;border:1px solid #639286;vertical-align:-1px}
+.penrose-color-dot.penrose-thick{background:#5aa99a}.penrose-color-dot.penrose-thin{background:#efc477}
+.penrose-warning{background:#fff6e2;border-left:3px solid #bb8c38;padding:9px 12px;border-radius:4px}
+#viz[aria-label^="Penrose"]{background:#eef2ec;max-height:460px}
+@media(max-width:550px){.penrose-tile-key{gap:7px}.penrose-tile-key>div{padding:8px}.penrose-explainer{padding:13px}.penrose-settings .fib-picker select{width:100%}}
+
+
+/* Module 7: guided domino invariant proof. */
+.proof-walkthrough{margin:28px 0 12px}
+.proof-walkthrough h2{margin-bottom:8px}
+.proof-overview{color:#48625d;margin-top:0}
+.proof-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.proof-step{background:#fff;border:1px solid #d6e3d9;border-radius:12px;padding:16px 18px;min-width:0}
+.proof-step:last-child{grid-column:1/-1;border-color:#b5d4c4;background:#f2f9f4}
+.proof-step-label{font-size:11px;letter-spacing:.11em;font-weight:800;color:#44786b}
+.proof-step h3{font-size:17px;line-height:1.35;margin:5px 0 9px;color:#173f39}
+.proof-step p{margin:8px 0 0;font-size:14px;line-height:1.6}
+.proof-domino{display:inline-flex;border:3px solid #a97629;border-radius:7px;overflow:hidden;margin:2px 0 4px}
+.proof-domino span{width:72px;height:44px;display:grid;place-items:center;font-size:12px;font-weight:800}
+.proof-light{background:#f7f1db;color:#5b4a2a}.proof-dark{background:#28564e;color:#fff}
+.proof-counts{display:flex;gap:10px;flex-wrap:wrap;margin:11px 0}
+.proof-counts span{display:inline-flex;align-items:center;gap:8px;padding:6px 9px;background:#f3f7f2;border-radius:6px;font-size:14px;font-weight:700}
+.proof-swatch{display:inline-block;width:16px;height:16px;border-radius:3px;border:1px solid #899c94}
+.proof-swatch-light{background:#f7f1db}.proof-swatch-dark{background:#28564e}
+.proof-table-wrap{overflow-x:auto;margin:11px 0 3px}
+.proof-table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+.proof-table th,.proof-table td{text-align:left;border-bottom:1px solid #dce6dd;padding:7px 9px;white-space:nowrap}
+.proof-table th{background:#eef5ed;color:#24574d}
+.proof-formula{font-size:18px!important;font-weight:750;color:#146659;margin-top:13px!important}
+.proof-warning{margin-top:14px;background:#fff5e4;border-left:4px solid #bc8e37;padding:13px 15px;border-radius:7px;line-height:1.55;font-size:14px}
+.proof-next{margin-top:11px;background:#ebf5ee;border-left:4px solid #347c68;padding:13px 15px;border-radius:7px;line-height:1.55;font-size:14px}
+@media(max-width:760px){.proof-steps{grid-template-columns:1fr}.proof-step:last-child{grid-column:auto}.proof-step{padding:15px}.proof-table{font-size:12px}}
+
+
+/* Module 8: guided introduction to mathematical models of epithelial cell mosaics. */
+.bio-lesson{margin:28px 0 16px}
+.bio-sublead{color:#4b6b61}
+.bio-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bio-step{padding:17px 19px;background:white;border:1px solid #d2e3da;border-radius:12px;min-width:0}
+.bio-step:nth-child(5){grid-column:1/-1;background:#f1f8f3}
+.bio-step-tag{font-weight:800;font-size:11px;letter-spacing:.11em;color:#267466}
+.bio-step h3{font-size:18px;margin:7px 0 8px;line-height:1.4}
+.bio-step p{font-size:14px;line-height:1.62;margin:0}
+.bio-equation{margin-top:12px;padding:10px 13px;color:#15564d;background:#edf6ef;border-radius:7px;font-size:17px;font-weight:700;overflow-wrap:anywhere}
+.bio-note{padding:14px 16px;background:#fff5e2;border-left:4px solid #c99742;border-radius:8px;font-size:14px;line-height:1.65;margin-top:14px}
+.bio-sources{margin-top:14px;background:white;border:1px solid #d6e3d9;padding:11px 16px;border-radius:9px;font-size:14px}
+.bio-sources summary{cursor:pointer;font-weight:750}
+.bio-sources p{margin:8px 0}
+.bio-settings{display:flex;flex-direction:column;gap:10px;width:100%}
+.bio-settings label{font-weight:700}
+.bio-settings input[type=range]{width:220px;max-width:57vw}
+.bio-side-chart{width:100%;margin-top:15px;border:1px solid #d6e4da;padding:14px 16px;background:#f8fbf8;border-radius:10px}
+.bio-side-chart:empty{display:none}
+.bio-side-chart h3{font-size:16px;margin:0 0 12px}
+.bio-bars{display:grid;gap:7px}
+.bio-bar-row{display:grid;grid-template-columns:68px minmax(0,1fr) 28px;gap:9px;align-items:center;font-size:12px}
+.bio-bar-track{background:#e1e8e2;height:13px;border-radius:5px;overflow:hidden}
+.bio-bar-fill{background:#dfb55a;height:100%;min-width:0;transition:width .16s ease}
+.bio-bar-fill.six{background:#4fa58f}
+.bio-bar-row strong{text-align:right;font-variant-numeric:tabular-nums}
+#viz[aria-label^="Voronoi"]{max-height:470px}
+@media(max-width:760px){.bio-steps{grid-template-columns:1fr}.bio-step:nth-child(5){grid-column:auto}.bio-step{padding:14px}.bio-lesson{margin-top:23px}}
+@media(max-width:550px){.bio-bar-row{grid-template-columns:62px minmax(0,1fr) 24px;gap:7px}.bio-equation{font-size:15px}}
+
+/* Module 9: research methodology and reproducible analysis. */
+.research-lesson{margin:27px 0 12px}
+.research-lesson h2{margin-bottom:8px}
+.research-lead{color:#47665c;margin-top:0}
+.research-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.research-step{border-radius:12px;background:#fff;border:1px solid #d2e0d6;padding:17px 18px;min-width:0}
+.research-step h3{font-size:18px;line-height:1.35;margin:6px 0 9px;color:#154239}
+.research-step p{font-size:14px;line-height:1.65;margin:8px 0 0}
+.research-step-num{display:block;font-size:11px;color:#2b7565;font-weight:850;letter-spacing:.08em}
+.research-math{font-size:16px;font-weight:750;background:#eef6f0;color:#175448;border-radius:7px;padding:10px 12px;margin-top:9px;overflow-wrap:anywhere}
+.research-caution{background:#fff5e3;border-left:4px solid #c79742;border-radius:8px;padding:13px 16px;margin-top:16px;line-height:1.65;font-size:14px}
+.research-reference{background:#fff;border:1px solid #d4e1d7;border-radius:9px;padding:12px 15px;margin-top:13px;font-size:14px}
+.research-reference summary{cursor:pointer;font-weight:750}
+.research-reference p{margin:8px 0}
+.research-controls{width:100%;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.research-slider{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-weight:700}
+.research-slider input[type=range]{width:220px;max-width:45vw}
+.research-slider output{min-width:38px;font-variant-numeric:tabular-nums}
+.research-seed-label{font-weight:700}
+.research-seed-label input{width:110px;border:1px solid #b9ccc3;border-radius:7px;padding:8px;color:#123b38;background:white}
+.research-prediction{display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:100%;font-weight:750}
+.research-prediction select{width:min(100%,550px);font-weight:500}
+.research-result-panel{margin-top:16px;border-radius:11px;background:#f7faf7;border:1px solid #d4e4d8;padding:15px 17px;font-size:14px}
+.research-result-panel h3{font-size:18px;margin:0 0 6px}
+.research-table-caption{font-size:13px;margin:5px 0 12px;color:#4e6c60}
+.research-table-scroll{overflow-x:auto;max-width:100%}
+.research-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;font-size:13px}
+.research-table th,.research-table td{padding:8px 10px;border-bottom:1px solid #dbe6dd}
+.research-table th{background:#e9f3eb;color:#274f45;font-weight:800}
+.research-table th:first-child,.research-table td:first-child{text-align:left}
+.research-table tr.selected{background:#dff0e5}
+.research-row-select{border:1px solid #9ebbb0;padding:4px 10px;min-width:52px;font-weight:700;background:white}
+.research-inspect{background:white;padding:12px 13px;border:1px solid #dbe8df;border-radius:8px;margin-top:14px;line-height:1.65}
+.research-chart-note{color:#4d685f;line-height:1.6;font-size:13px;margin:13px 0 0}
+.research-help{line-height:1.65}
+#viz[aria-label^="Research"]{max-height:420px}
+@media(max-width:760px){.research-steps{grid-template-columns:1fr}.research-step{padding:14px 16px}}
+@media(max-width:550px){.research-controls{gap:11px}.research-slider{width:100%}.research-slider input[type=range]{max-width:none;width:min(100%,220px)}.research-table{font-size:12px}.research-table th,.research-table td{padding:7px 8px}.research-step h3{font-size:16px}}
