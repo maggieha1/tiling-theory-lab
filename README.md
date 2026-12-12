@@ -35,6 +35,8 @@ Each module includes an explanation and a short knowledge-check question.
 - Gibson, M. C., et al. (2006). The emergence of geometric order in proliferating metazoan epithelia. *Nature*, 442, 1038–1041.
 - Penrose rhombus tiling background: https://tilings.math.uni-bielefeld.de/substitution/penrose-rhomb/
 
-## Rights and license
+## License
 
-No license file is included. Copyright ownership does **not** automatically grant others permission to reuse or modify the files. If you want the repository to be an open educational resource, choose and add an appropriate license (for example MIT for code; a Creative Commons license may be suitable for original educational writing). Check that you have permission to redistribute all included content.
+The original website source code (HTML, CSS, and JavaScript) is licensed under the [MIT License](LICENSE). The original educational explanations, exercises, and diagrams are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE-CONTENT.md](LICENSE-CONTENT.md). Third-party materials and cited sources remain subject to their respective rights.
+
+
