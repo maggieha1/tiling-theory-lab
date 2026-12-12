@@ -2,28 +2,6 @@
 
 A free, interactive introduction to mathematical tilings for undergraduate students who know calculus. Built with **HTML, CSS and vanilla JavaScript**. No package installation, API key, backend, build system or external JavaScript libraries are needed.
 
-## Publish to GitHub Pages (new repository)
-
-1. On GitHub, click **New repository**. Choose a repository name, for example `tiling-theory-lab`, set its visibility to **Public**, and create it.
-2. Upload these **four files directly to the repository's top level** (not inside an extra folder):
-   - `index.html` — page structure
-   - `style.css` — page layout and responsive styling
-   - `app.js` — all lessons, interactive labs and quizzes
-   - `README.md` — these instructions
-3. Commit the files to your `main` branch.
-4. In the repository choose **Settings → Pages → Build and deployment → Source: Deploy from a branch**, then set **Branch: main** and **Folder: / (root)**; click **Save**.
-5. In **Actions**, check that the Pages deployment succeeds. A repository called `tiling-theory-lab` under the account `maggieha1` will normally be available at `https://maggieha1.github.io/tiling-theory-lab/`. If you chose a different name, replace the last part with the repository name.
-
-**Important:** The files must be named exactly `index.html`, `style.css`, and `app.js`, with the capitalization shown. Do not upload only the ZIP or nest the files inside a `tiling-theory-lab-final` folder.
-
-### Local preview
-
-Open `index.html` in a browser to run the site locally. You can also open the separate **standalone HTML preview** (if supplied), which embeds the CSS and JavaScript in a single HTML file. You do not need the standalone preview on GitHub.
-
-### Updating the site later
-
-Replace the updated files at the same repository level and commit them. Confirm the new commit appears in **Actions**. If a browser seems to retain an older copy, do a hard refresh (`Ctrl+Shift+R` on Windows; `Cmd+Shift+R` on macOS) and check the deployed commit. Stylesheet and script references include version identifiers to reduce caching issues.
-
 ## Course outline
 
 | Module | Topic | Interactive lab |
@@ -38,7 +16,7 @@ Replace the updated files at the same repository level and commit them. Confirm 
 | 8 | Mathematical biology | Nearest-seed Voronoi construction and cell-mosaic statistics |
 | 9 | Research methodology | Reproducible Voronoi disorder experiment, CSV export and paper outline |
 
-Each module includes an explanation and a short knowledge-check question. Completion state is saved in your browser's `localStorage` and is not sent anywhere. Simulations are run client-side and may need a modern browser.
+Each module includes an explanation and a short knowledge-check question.
 
 ## Important mathematical and scientific notes
 
